@@ -1,0 +1,2 @@
+feedparser
+win11toast
